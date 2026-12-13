@@ -22,6 +22,7 @@ Enzo y Cero son Los Rejeros. Deben plata, y si no la juntan antes del Festival d
 | `C` | Cambiar de personaje |
 | `M` | Mapa y GPS |
 | `P` | Dificultad |
+| `Esc` | Pausa |
 
 Se juega en computadora, con teclado y mouse. Necesita internet para cargar el motor 3D (Three.js). La partida se guarda sola en el navegador.
 
